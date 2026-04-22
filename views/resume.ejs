@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Resume — Shubham Sharma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Code:wght@400;500&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #050a18;
+      --cyan: #00f0ff;
+      --gold: #f5c518;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background: var(--navy);
+      color: white;
+      font-family: 'Syne', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 6rem);
+      letter-spacing: 0.06em;
+      background: linear-gradient(135deg, white 0%, var(--cyan) 60%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    p {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.5);
+      max-width: 400px;
+      line-height: 1.8;
+    }
+    a {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--cyan);
+      color: var(--navy);
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    a:hover { background: white; transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+  <h1>Interactive Resume</h1>
+  <p>The interactive game-style resume lives here. Place your <code>final.html</code> content in this view.</p>
+  <a href="/">← Back to Portfolio</a>
+</body>
+</html>
